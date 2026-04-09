@@ -1,0 +1,7 @@
+torch
+torchvision
+ultralytics
+numpy
+scikit-learn
+matplotlib
+tqdm
